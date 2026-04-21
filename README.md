@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Mario 👋
 
-<!--
-**mariopicerno/mariopicerno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 What I Do
+I build, design and experiment with AI, focusing on:
 
-Here are some ideas to get you started:
+- Generative AI applications
+- LLM-based agents
+- Workflow automation (n8n, APIs, integrations)
+- Prompt engineering & AI system design
+- RAG systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 This profile
+This GitHub profile is used to share personal AI projects, experiments, prototypes and proof-of-concepts.
+
+⚠️ Work-related projects are not included here.
+
+### 🛠 Tech Stack
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
+![LLMs](https://img.shields.io/badge/-LLMs-05122A?style=flat)&nbsp;
+![LangChain](https://img.shields.io/badge/-LangChain-05122A?style=flat)&nbsp;
+![APIs](https://img.shields.io/badge/-APIs-05122A?style=flat&logo=fastapi)&nbsp;
+![RAG](https://img.shields.io/badge/-RAG_Systems-05122A?style=flat)&nbsp;
+
+### 📫 Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mario%20Picerno-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mpicerno/)
